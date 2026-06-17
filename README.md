@@ -128,6 +128,8 @@ npm run preview
 9. Use Export Trade History Ledger to CSV to download trade records.
 10. Use Clear Ledger & Reset Exchange to restore the exchange to its default state.
 
+<img width="1470" height="802" alt="Screenshot 2026-06-17 at 4 43 33 PM" src="https://github.com/user-attachments/assets/c0a975b2-498f-4a9c-b302-9f3c499abab5" />
+
 ## Matching Engine Logic
 
 The simulator uses price-time priority:
