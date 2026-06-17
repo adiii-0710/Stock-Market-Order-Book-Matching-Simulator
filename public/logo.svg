@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Stock Market Order-Book Matching Simulator Logo</title>
+  <desc id="desc">A trading terminal icon with bid and ask bars and a rising price line.</desc>
+  <rect width="512" height="512" rx="64" fill="#101722"/>
+  <rect x="72" y="86" width="368" height="340" rx="22" fill="#151f2d" stroke="#34445c" stroke-width="12"/>
+  <path d="M112 348h288" stroke="#42546d" stroke-width="10" stroke-linecap="round"/>
+  <path d="M112 280h288" stroke="#263548" stroke-width="8" stroke-linecap="round"/>
+  <path d="M112 212h288" stroke="#263548" stroke-width="8" stroke-linecap="round"/>
+  <path d="M112 144h288" stroke="#263548" stroke-width="8" stroke-linecap="round"/>
+  <rect x="116" y="300" width="118" height="26" rx="8" fill="#23c483"/>
+  <rect x="116" y="244" width="174" height="26" rx="8" fill="#23c483"/>
+  <rect x="278" y="188" width="118" height="26" rx="8" fill="#ff6f7d"/>
+  <rect x="226" y="132" width="170" height="26" rx="8" fill="#ff6f7d"/>
+  <path d="M112 356l70-76 54 32 74-104 90-48" fill="none" stroke="#74b9ff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400" cy="160" r="17" fill="#f7d774"/>
+</svg>
